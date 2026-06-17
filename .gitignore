@@ -1,0 +1,15 @@
+# Build output
+bin/
+obj/
+*.exe
+*.pdb
+*.ilk
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+
+# Temp
+*.tmp
+*.cache
